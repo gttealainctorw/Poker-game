@@ -2,10 +2,14 @@
 
 A fully playable Texas Hold'em poker game built in vanilla JavaScript, featuring a real-time Monte Carlo probability engine that estimates each player's win chances after every round.
 
-## 🎮 Live Demo
-Open `royal_poker.html` directly in your browser — no install, no dependencies.
+## ▶️ How to Play
+1. Download `royal_poker.html`
+2. Open it in any browser (Chrome, Firefox, Safari)
+3. That's it — no install, no server, no dependencies
 
-## 🚀 Features
+> Just one file. Double click and play.
+
+## 🎮 Features
 - ♠ Full Texas Hold'em: Pre-flop, Flop, Turn, River
 - 🎲 2–6 players with custom names
 - 💰 Chip system with betting, raising, calling and folding
@@ -27,23 +31,12 @@ The more simulations, the closer the estimate gets to the true probability.
 
 ## 📁 Files
 ```
-royal_poker.html       # The entire game — single file, no dependencies
-monte_carlo_poker.py   # Manim animation explaining Monte Carlo visually
-```
-
-## 🎬 Educational Animation
-The repo also includes a [Manim](https://www.manim.community/) animation (`monte_carlo_poker.py`) that explains the Monte Carlo method visually in ~20 seconds, 3Blue1Brown style.
-
-To render it:
-```bash
-pip install manim
-manim -qh monte_carlo_poker.py MonteCarloPOker
+royal_poker.html       # The entire game — download and open in browser
 ```
 
 ## 🛠 Tech Stack
 - **Game:** Vanilla HTML + CSS + JavaScript (zero dependencies)
 - **Probability engine:** Monte Carlo simulation (pure JS)
-- **Animation:** Python + Manim
 
 ## 📜 License
 MIT — free to use, modify and share.
